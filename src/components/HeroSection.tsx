@@ -15,7 +15,7 @@ export function HeroSection() {
   const [isAwardModalOpen, setIsAwardModalOpen] = useState(false);
 
   return (
-    <section id="home" className="relative min-h-screen flex items-center justify-center overflow-hidden bg-gradient-to-br from-deep-green via-kipeto-green to-deep-green">
+    <section id="home" className="relative min-h-screen flex items-center justify-center overflow-hidden bg-gradient-to-br from-deep-green via-kipeto-green to-deep-green pt-20">
       {/* Animated Background Gradient Orbs */}
       <motion.div
         className="absolute top-20 right-20 w-96 h-96 bg-light-mint rounded-full blur-3xl opacity-20"
